@@ -3,40 +3,80 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Songo privacy policy</title>
+<title>Privacy Policy · Songo: Pit and Seed Game</title>
 <meta name="description" content="What the board game Songo stores and sends.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect x='32' y='32' width='448' height='448' rx='108' fill='%23161412'/%3E%3Ccircle cx='256' cy='256' r='132' fill='%23F3EFE7'/%3E%3Ccircle cx='256' cy='206' r='30' fill='%23C2331A'/%3E%3Ccircle cx='212' cy='290' r='30' fill='%23161412'/%3E%3Ccircle cx='300' cy='290' r='30' fill='%23161412'/%3E%3C/svg%3E">
 <style>
-  :root { --ground: #F3EFE7; --ink: #161412; --ink2: #55504A; --ink3: #6E675E; --line: #D8D0C3; --ba: #C2331A; }
+  :root {
+    --bg: #f3efe7; --surface: #faf8f3; --text: #161412; --muted: #55504a; --line: #d8d0c3;
+    --brand: #c2331a; --link: #a32a14; --chip: #e9e3d7;
+  }
   @media (prefers-color-scheme: dark) {
-    :root { --ground: #171513; --ink: #ECE6DB; --ink2: #A59D92; --ink3: #8A8378; --line: #332F2A; --ba: #E5532F; }
+    :root {
+      --bg: #171513; --surface: #1e1b18; --text: #ece6db; --muted: #a59d92; --line: #332f2a;
+      --brand: #e5532f; --link: #f08a6e; --chip: #26221d;
+    }
   }
   * { box-sizing: border-box; }
-  html { background: var(--ground); }
-  body { margin: 0; color: var(--ink); font: 17px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif; }
-  main { max-width: 38rem; margin: 0 auto; padding: 4.5rem 1.25rem 6rem; }
-  .name { font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ba); font-weight: 600; margin: 0 0 .9rem; }
-  h1 { font: 700 2.5rem/1.1 "Segoe UI Variable Display", "Segoe UI", system-ui, sans-serif; letter-spacing: -.01em; margin: 0 0 .6rem; }
-  .date { color: var(--ink3); font-size: .9rem; margin: 0 0 2.2rem; }
-  h2 { font-size: 1.15rem; font-weight: 600; margin: 2.6rem 0 .6rem; padding-top: 1.4rem; border-top: 1px solid var(--line); }
-  p, ul { margin: 0 0 1rem; color: var(--ink2); }
-  .lead { color: var(--ink); font-size: 1.1rem; }
-  ul { padding-left: 1.2rem; }
-  li { margin-bottom: .35rem; }
-  li::marker { color: var(--ink3); }
-  a { color: var(--ink); text-decoration-color: var(--ba); text-underline-offset: 3px; }
-  strong { color: var(--ink); font-weight: 600; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.65 "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  a { color: var(--link); text-underline-offset: 2px; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+  header { border-bottom: 1px solid var(--line); background: var(--surface); }
+  header .wrap { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding-top: 14px; padding-bottom: 14px; }
+  .brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 600; margin-right: auto; }
+  .brand svg { width: 32px; height: 32px; flex: none; }
+  nav { display: flex; gap: 18px; font-size: 15px; }
+  nav a { color: var(--muted); text-decoration: none; }
+  nav a:hover, nav a[aria-current="page"] { color: var(--text); }
+  main.wrap { padding-top: 40px; padding-bottom: 56px; }
+  h1 { font-size: clamp(28px, 6vw, 36px); line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.01em; }
+  h2 { font-size: 20px; margin: 36px 0 8px; }
+  p { margin: 0 0 12px; }
+  .meta { color: var(--muted); margin: 0 0 24px; font-size: 15px; }
+  .summary { background: var(--chip); border-radius: 14px; padding: 18px 20px; margin: 0 0 8px; }
+  .summary p { margin: 0 0 8px; }
+  .summary ul { margin: 0; padding-left: 20px; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin: 4px 0; }
+  footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  footer .wrap { padding-top: 20px; padding-bottom: 28px; display: flex; gap: 8px 18px; flex-wrap: wrap; }
+  footer a { color: var(--muted); }
 </style>
 </head>
 <body>
-<main>
-  <p class="name">Songo</p>
-  <h1>Privacy policy</h1>
-  <p class="date">Last updated: 28 November 2026</p>
+<header>
+  <div class="wrap">
+    <a class="brand" href="./">
+      <svg viewBox="0 0 512 512" aria-hidden="true"><rect x="32" y="32" width="448" height="448" rx="108" fill="#161412"/><circle cx="256" cy="256" r="132" fill="#F3EFE7"/><circle cx="256" cy="206" r="30" fill="#C2331A"/><circle cx="212" cy="290" r="30" fill="#161412"/><circle cx="300" cy="290" r="30" fill="#161412"/></svg>
+      Songo: Pit and Seed Game
+    </a>
+    <nav aria-label="Site">
+      <a href="./" aria-current="page">Privacy</a>
+      <a href="mailto:yvanderio@hotmail.com?subject=Songo">Contact</a>
+    </nav>
+  </div>
+</header>
 
-  <p class="lead">Songo is a board game for Windows published by Yvan Ngneunmeu. This page says what the game stores and sends.</p>
+<main class="wrap">
+  <h1>Privacy Policy</h1>
+  <p class="meta">Effective November 28, 2026 · Applies to Songo: Pit and Seed Game for Windows, published by Yvan Ngneunmeu</p>
+
+  <div class="summary">
+    <p><strong>The short version:</strong> the game knows nothing about you unless you play online, and then only the name you pick and the games you play.</p>
+    <ul>
+      <li>No ads, no analytics, no tracking.</li>
+      <li>No account: no email address, no password, no sign-in.</li>
+      <li>To play online you choose a name. Your games, results and rating are kept on the Songo server.</li>
+    </ul>
+  </div>
 
   <h2>If you never play online</h2>
-  <p>Nothing is sent to the Songo server unless you open <strong>Play online</strong> or the leaderboard. Opening Play online contacts the server to check that it is awake, and opening the leaderboard fetches the ranking; neither sends anything about you until you choose a name. As with any internet connection, the server sees the network address (IP address) your PC connects from when either page is opened. Your settings, the lessons you have finished and the levels you have beaten are kept in a file on your PC and are removed when you uninstall the game. There are no ads and no analytics.</p>
+  <p>Nothing is sent to the Songo server unless you open <strong>Play online</strong> or the leaderboard. Opening Play online contacts the server to check that it is awake, and opening the leaderboard fetches the ranking; neither sends anything about you until you choose a name. As with any internet connection, the server sees the network address (IP address) your PC connects from when either page is opened.</p>
+  <p>Your settings, the lessons you have finished and the levels you have beaten are kept in a file on your PC and are removed when you uninstall the game. There are no ads and no analytics.</p>
   <p>Each time it starts, the game asks the Microsoft Store what you own and what it sells, as any Store app with add-ons does. Purchases of boards, seed sets and the master’s reading are made through the Microsoft Store. Microsoft handles the payment; Songo only learns which items you own.</p>
 
   <h2>If you play online</h2>
@@ -53,7 +93,7 @@
   <p>This information is used only to run online play. It is not sold, not shared with advertisers, and not used to build a profile of you.</p>
 
   <h2>Keeping and deleting</h2>
-  <p>Online information is kept for as long as the service runs. “Forget this computer” in Settings removes the key from your PC. To have your name and games removed from the server, write to <a href="mailto:yvanderio@hotmail.com"><strong>yvanderio@hotmail.com</strong></a> with the name you play under and, if you can, the time of a recent game.</p>
+  <p>Online information is kept for as long as the service runs. “Forget this computer” in Settings removes the key from your PC. To have your name and games removed from the server, write to <a href="mailto:yvanderio@hotmail.com">yvanderio@hotmail.com</a> with the name you play under and, if you can, the time of a recent game.</p>
 
   <h2>Children</h2>
   <p>Songo does not knowingly collect personal information from children. A name chosen for online play should not be a child’s real name.</p>
@@ -62,7 +102,15 @@
   <p>If this policy changes, the new version will be published at this address with a new date.</p>
 
   <h2>Contact</h2>
-  <p>Yvan Ngneunmeu, <a href="mailto:yvanderio@hotmail.com"><strong>yvanderio@hotmail.com</strong></a></p>
+  <p>Yvan Ngneunmeu, <a href="mailto:yvanderio@hotmail.com">yvanderio@hotmail.com</a></p>
 </main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Yvan Ngneunmeu</span>
+    <a href="./">Privacy Policy</a>
+    <a href="mailto:yvanderio@hotmail.com?subject=Songo">Contact</a>
+  </div>
+</footer>
 </body>
 </html>
