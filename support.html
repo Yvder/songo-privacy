@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Songo: Pit and Seed Game</title>
+<meta name="description" content="Answers to common questions about the board game Songo, and how to reach the developer.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect x='32' y='32' width='448' height='448' rx='108' fill='%23161412'/%3E%3Ccircle cx='256' cy='256' r='132' fill='%23F3EFE7'/%3E%3Ccircle cx='256' cy='206' r='30' fill='%23C2331A'/%3E%3Ccircle cx='212' cy='290' r='30' fill='%23161412'/%3E%3Ccircle cx='300' cy='290' r='30' fill='%23161412'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #f3efe7; --surface: #faf8f3; --text: #161412; --muted: #55504a; --line: #d8d0c3;
+    --brand: #c2331a; --link: #a32a14; --chip: #e9e3d7;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #171513; --surface: #1e1b18; --text: #ece6db; --muted: #a59d92; --line: #332f2a;
+      --brand: #e5532f; --link: #f08a6e; --chip: #26221d;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.65 "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  a { color: var(--link); text-underline-offset: 2px; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 16px; }
+  header { border-bottom: 1px solid var(--line); background: var(--surface); }
+  header .wrap { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding-top: 14px; padding-bottom: 14px; }
+  .brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 600; margin-right: auto; }
+  .brand svg { width: 32px; height: 32px; flex: none; }
+  nav { display: flex; gap: 18px; font-size: 15px; }
+  nav a { color: var(--muted); text-decoration: none; }
+  nav a:hover, nav a[aria-current="page"] { color: var(--text); }
+  main.wrap { padding-top: 40px; padding-bottom: 56px; }
+  h1 { font-size: clamp(28px, 6vw, 36px); line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.01em; }
+  h2 { font-size: 20px; margin: 40px 0 12px; }
+  p { margin: 0 0 12px; }
+  .lead { color: var(--muted); margin: 0 0 24px; }
+  .contact { background: var(--chip); border-radius: 14px; padding: 18px 20px; }
+  .contact p { margin: 0 0 8px; }
+  .contact .email { font-size: 18px; font-weight: 600; }
+  .contact ul { margin: 0; padding-left: 20px; }
+  li { margin: 4px 0; }
+  details { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 0 18px; margin: 0 0 10px; }
+  summary { cursor: pointer; font-weight: 600; padding: 14px 0; list-style: none; display: flex; gap: 12px; align-items: baseline; }
+  summary::-webkit-details-marker { display: none; }
+  summary::before { content: ""; flex: none; width: 7px; height: 7px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: translateY(-2px) rotate(-45deg); transition: transform .15s ease; }
+  details[open] summary::before { transform: translateY(-4px) rotate(45deg); }
+  details[open] summary { border-bottom: 1px solid var(--line); margin-bottom: 10px; }
+  details p { color: var(--muted); }
+  footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+  footer .wrap { padding-top: 20px; padding-bottom: 28px; display: flex; gap: 8px 18px; flex-wrap: wrap; }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="home">
+      <svg viewBox="0 0 512 512" aria-hidden="true"><rect x="32" y="32" width="448" height="448" rx="108" fill="#161412"/><circle cx="256" cy="256" r="132" fill="#F3EFE7"/><circle cx="256" cy="206" r="30" fill="#C2331A"/><circle cx="212" cy="290" r="30" fill="#161412"/><circle cx="300" cy="290" r="30" fill="#161412"/></svg>
+      Songo: Pit and Seed Game
+    </a>
+    <nav aria-label="Site">
+      <a href="home">Home</a>
+      <a href="support" aria-current="page">Support</a>
+      <a href="./">Privacy</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <h1>Support</h1>
+  <p class="lead">Answers to common questions, and how to reach the developer.</p>
+
+  <div class="contact">
+    <p>Something not working, or an idea for the game? Email:</p>
+    <p class="email"><a href="mailto:yvanderio@hotmail.com?subject=Songo">yvanderio@hotmail.com</a></p>
+    <p>To get help faster, please include:</p>
+    <ul>
+      <li>Your Windows version (for example, Windows 11 24H2).</li>
+      <li>What you did, what you expected, and what happened instead.</li>
+      <li>For an online game: the name you play under and roughly when the game was played.</li>
+    </ul>
+  </div>
+
+  <h2>Frequently asked questions</h2>
+
+  <details>
+    <summary>How do I learn the rules?</summary>
+    <p>Open <em>Learn</em> on the home screen. Eight short lessons cover sowing, capturing, chains, the gate, feeding, the great lap, the cancelled grand slam and the last seed. Each one sets up a real position and asks you to find the move.</p>
+  </details>
+
+  <details>
+    <summary>Is the game free?</summary>
+    <p>Yes. Every way of playing is free: the eight computer opponents, two players on one screen, online play and the lessons. There are no ads. Three boards, four seed sets and the master’s reading are optional purchases.</p>
+  </details>
+
+  <details>
+    <summary>Do I need an account to play online?</summary>
+    <p>No. You choose a name and a colour, and that is all. No email address or password is asked for. Your seat is saved on your computer.</p>
+  </details>
+
+  <details>
+    <summary>Why does “Play online” sometimes take a while to connect?</summary>
+    <p>The game’s server rests when nobody has played for a while, and takes up to a minute to wake. The page says “Connecting…” while it does. Once it is awake, everything is immediate.</p>
+  </details>
+
+  <details>
+    <summary>What is the master’s reading?</summary>
+    <p>After any game that was won or lost, the review tells you at which move it turned. The master’s reading, an optional purchase, goes further: it shows who was ahead move by move, what a master would have played instead of each of your weaker moves, and lets you play the game on again from any move.</p>
+  </details>
+
+  <details>
+    <summary>I bought a board, seeds or the reading. How do I get them on another PC?</summary>
+    <p>Purchases belong to your Microsoft account. Install Songo from the Microsoft Store on the other PC while signed in with the same account, and what you own is there. Nothing has to be bought twice.</p>
+  </details>
+
+  <details>
+    <summary>A purchase does not show up. What can I do?</summary>
+    <p>Make sure the PC is connected to the internet and that the Microsoft Store is signed in with the account that made the purchase, then close Songo and open it again. If it still does not appear, write to the address above.</p>
+  </details>
+
+  <details>
+    <summary>How do I change the board, the seeds, the language or the theme?</summary>
+    <p>Boards and seeds: <em>Boards and seeds</em> on the home screen, or the <em>Board and seeds</em> line when you choose a level. Language: the button at the top of the home screen. Light or dark, sound, music and animation speed are in <em>Settings</em>.</p>
+  </details>
+
+  <details>
+    <summary>How do I remove my online name and games?</summary>
+    <p><em>Settings → Forget this computer</em> removes your seat from this PC. To have your name and games removed from the server, write to the address above with the name you play under. The <a href="./">Privacy Policy</a> says exactly what is stored.</p>
+  </details>
+
+  <details>
+    <summary>Which rules does the game follow?</summary>
+    <p>The traditional rules of Songo as played in Cameroon, Gabon and Equatorial Guinea. One addition for digital play: after 80 moves without a capture, each player keeps the seeds on their side.</p>
+  </details>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Yvan Ngneunmeu</span>
+    <a href="support">Support</a>
+    <a href="./">Privacy Policy</a>
+  </div>
+</footer>
+</body>
+</html>
